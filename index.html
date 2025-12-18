@@ -15,91 +15,101 @@
             <img src="./assets/img/logo/image-crear-un-logo-que-se-llame-nov-1766011815290.png" height="150" alt="">
             <p>Gestiona con inteligencia</p>
         </div>
-        <nav class="navbar">
-            <div class="nav inicio-navbar">
-                <a href="#inicio">
-                    <p>Inicio</p>
-                </a>
-            </div>
-            <div class="nav feature-navbar">
-                <a href="#feature">
-                    <img width="20" height="20" src="https://img.icons8.com/material-outlined/24/tasks.png" alt="tasks"/>
-                    <p>Gestion tareas y equipos </p></a>
-            </div>
-            <div class="nav planes-navbar">
-                <a href="#plan">
-                    <img  width="20" height="20" src="https://img.icons8.com/material-outlined/24/shopping-cart--v1.png" alt="shopping-cart--v1"/>
-                    <p>Compra tu plan</p>
-                </a>
-            </div>
-            <div class="nav contacto-navbar">
-                <a href="#contacto">
-                    <img width="20" height="20" src="https://img.icons8.com/external-parzival-1997-detailed-outline-parzival-1997/64/external-improve-human-networking-parzival-1997-detailed-outline-parzival-1997.png" alt="somos"/>
-                    <p>Somos</p>
-                </a>
-            </div>
-        </nav>
+        <div class="nav-response">
+            <input type="checkbox" id="menu-response">
+            <label for="menu-response" class="menu-btn"><svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="30" height="30" viewBox="0 0 50 50">
+<path d="M 0 7.5 L 0 12.5 L 50 12.5 L 50 7.5 Z M 0 22.5 L 0 27.5 L 50 27.5 L 50 22.5 Z M 0 37.5 L 0 42.5 L 50 42.5 L 50 37.5 Z"></path>
+</svg></label>
+            <nav class="navbar">
+                <div class="nav inicio-navbar">
+                    <a href="#inicio">
+                        <p>Inicio</p>
+                    </a>
+                </div>
+                <div class="nav feature-navbar">
+                    <a href="#feature">
+                        <img width="20" height="20" src="https://img.icons8.com/material-outlined/24/tasks.png" alt="tasks"/>
+                        <p>Gestion tareas y equipos </p></a>
+                </div>
+                <div class="nav planes-navbar">
+                    <a href="#plan">
+                        <img  width="20" height="20" src="https://img.icons8.com/material-outlined/24/shopping-cart--v1.png" alt="shopping-cart--v1"/>
+                        <p>Compra tu plan</p>
+                    </a>
+                </div>
+                <div class="nav contacto-navbar">
+                    <a href="#contacto">
+                        <img width="20" height="20" src="https://img.icons8.com/external-parzival-1997-detailed-outline-parzival-1997/64/external-improve-human-networking-parzival-1997-detailed-outline-parzival-1997.png" alt="somos"/>
+                        <p>Somos</p>
+                    </a>
+                </div>
+            </nav>
+        </div>    
     </header>
     <main class="main-container">
         <section class="hero">
             <div class="div2-hero">
-                <div class="descripcion-hero">
+                <div class="div2 descripcion-hero">
                     <h1>NovaDesk</h1>
                     <p>Empresa destinada a la <strong>gestion de equipos de computo y administracion de tareas</strong></p>
                 </div>
-                <div>
+                <div class="div2 registrate-aqui">
                     <a href="#contacto"><img src="./assets/img/cta/image-cta-de-registrate-aqui-1766024406709.png" height="200px" alt=""></a>
                 </div>
             </div>    
             <div class="cta-hero">
-                    <img src="./assets/img/cta/cta-principal.png" width="500px" alt="CTA">
+                    <img src="./assets/img/cta/cta-principal.png" alt="CTA">
             </div>
-        <section>
+        </section>
         <section class="feature">
             <h1 class="titulo-feature">Que puedes hacer con nuestra aplicacion?</h1>
             <div class="lista-feature">
                 <ul>
-                    <li>Registro equipos</li>
-                    <li>Registro tareas</li>
-                    <li>Estado tareas</li>
-                    <li>Analisis de actividades</li>
+                    <li><img width="48" height="48" src="https://img.icons8.com/emoji/48/check-mark-emoji.png" alt="check-mark-emoji"/><p>Registro equipos</p></li>
+                    <li><img width="48" height="48" src="https://img.icons8.com/emoji/48/check-mark-emoji.png" alt="check-mark-emoji"/><p>Registro tareas</p></li>
+                    <li><img width="48" height="48" src="https://img.icons8.com/emoji/48/check-mark-emoji.png" alt="check-mark-emoji"/><p>Estado tareas</p></li>
+                    <li><img width="48" height="48" src="https://img.icons8.com/emoji/48/check-mark-emoji.png" alt="check-mark-emoji"/><p>Analisis de actividades</p></li>
                 </ul>
             </div>
         </section>
         <section class="equipos">
-            
+            <div class="titulo-equipos">
+                <h1>Gestion Equipos</h1>
+            </div>
             <form action="#" class="form-equipos">
                 <label for="name">Nombre equipo</label>
                 <input type="text" id="name" name="name" placeholder="ingresa tu nombre equipo...">
                 <label for="state">Estado</label>
-                <input type="text" name="state" id="state">
+                <input type="text" name="state" id="state" placeholder="Ingresa el estado">
                 <label for="description">Descripcion</label>
                 <textarea name="description" id="description" placeholder="descripcion del equipo"></textarea>
             </form>
             <div class="gestion-equipos">
-                <div class="titulo-equipos">
-                    <h1>Gestion Equipos</h1>
-                </div>
+                
                 <table class="tabla-equipos">
-                    <caption class="titulo-tabla-equipos">Gestion de Equipos</caption>
-                    <thead class="formato-tabla-equipos">
-                        <tr>
-                            <th><strong>Equipos</strong></th>
-                            <th><strong>Estado</strong></th>
-                            <th><strong>Descripcion</strong></th>
-                        </tr>
-                        <tr>
-                            <th>laptop 1502</th>
-                            <th>80/100</th>
-                            <th>Capacidad de equipo 4gb resolucion ranged</th>
-                        </tr>
-                        <tr>
-                            <th>hp 302</th>
-                            <th>100/100</th>
-                            <th>Capacidad de equipo 16g sistema intel y resolucion de alta gama</th>
-                        </tr>
-                    </thead>
-                </table>
+    <caption class="titulo-tabla-equipos">Gestión de Equipos</caption>
+
+    <thead>
+        <tr>
+            <th>Equipos</th>
+            <th>Estado</th>
+            <th>Descripción</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>laptop 1502</td>
+            <td>80/100</td>
+            <td>Capacidad de equipo 4GB resolución media</td>
+        </tr>
+        <tr>
+            <td>hp 302</td>
+            <td>100/100</td>
+            <td>Capacidad de equipo 16GB sistema Intel</td>
+        </tr>
+    </tbody>
+</table>
             </div>
         </section>
         <section class="tareas">
@@ -132,6 +142,33 @@
                         </tr>
                     </thead>
                 </table>
+        </section>
+        <section class="testimonios">
+            <h2 class="testimonios__titulo">Testimonios de usuarios</h2>
+
+            <article class="testimonio">
+                <p class="testimonio__texto">
+                    “Esta aplicación me ayudó a organizar mis tareas diarias y a priorizar mejor mi tiempo.
+                    Ahora trabajo de forma más clara y sin retrasos.”
+                </p>
+                <span class="testimonio__autor">— Ana López, Estudiante</span>
+            </article>
+
+            <article class="testimonio">
+                <p class="testimonio__texto">
+                    “La gestión por listas y estados hizo que mi productividad aumentara.
+                    Es sencilla, rápida y muy fácil de usar.”
+                </p>
+                <span class="testimonio__autor">— David Pérez, Analista</span>
+            </article>
+
+            <article class="testimonio">
+                <p class="testimonio__texto">
+                    “Ver mis tareas completadas cada día me motiva a seguir siendo constante.
+                    Es una herramienta clave en mi rutina.”
+                </p>
+                <span class="testimonio__autor">— Laura Martínez, Emprendedora</span>
+            </article>
         </section>
         <section class="planes">
             <div class="plan plan1">
@@ -189,28 +226,29 @@
         </section>
     </main>
     <footer class="footer">
-        <div class="registro-footer" id="contacto">
-            <form class="form-registro-footer" action="#">
-                <label for="nombre">Nombre</label>
-                <input type="text" id="nombre" name="nombre" placeholder="Nombre Usuario">
-                <label for="email">Email</label>
-                <input type="email" name="email" id="email" placeholder="email">
-            </form>
-        </div>
-        <div >
-            <a href="#">Feature</a>
-            <a href="#">Sobre nosotros</a>
-            <a href="#">Trabajos</a>
-        </div>
-        <div>
-            <a href=""><img src="./assets/icons/icons8-facebook.svg" alt=""></a>
-        </div>
-        <div>
-            <a href=""><img src="./assets/icons/icons8-instagram.svg" alt=""></a>
-        </div>
-        <div>
-            <a href=""><img src="./assets/icons/icons8-twitterx.svg" alt=""></a>
-        </div>
-    </footer>
+    
+    <div class="footer__registro" id="contacto">
+        <form class="footer__form" action="#">
+            <label class="footer__label" for="nombre">Nombre</label>
+            <input class="footer__input" type="text" id="nombre" name="nombre" placeholder="Nombre Usuario">
+
+            <label class="footer__label" for="email">Email</label>
+            <input class="footer__input" type="email" name="email" id="email" placeholder="email">
+        </form>
+    </div>
+
+    <div class="footer__links">
+        <a class="footer__link" href="#">Feature</a>
+        <a class="footer__link" href="#">Sobre nosotros</a>
+        <a class="footer__link" href="#">Trabajos</a>
+    </div>
+
+    <div class="footer__redes">
+        <a class="footer__red" href="#"><img src="./assets/icons/icons8-facebook.svg" alt="Facebook"></a>
+        <a class="footer__red" href="#"><img src="./assets/icons/icons8-instagram.svg" alt="Instagram"></a>
+        <a class="footer__red" href="#"><img src="./assets/icons/icons8-twitterx.svg" alt="Twitter X"></a>
+    </div>
+
+</footer>
 </body>
 </html>

@@ -1,8 +1,8 @@
-*{
-    padding: 0;
+*,
+*::before,
+*::after{
     margin: 0;
-}
-::after{
+    padding: 0;
     box-sizing: border-box;
 }
 :root{
@@ -12,6 +12,7 @@
     --texto-principal:black;
     --texto-secundario:azure;
 }
+
 .bebas-neue-regular {
   font-family: "Bebas Neue", sans-serif;
   font-weight: 400;
@@ -26,6 +27,6 @@
         "main"
         "footer";
     grid-template-rows: repeat(7,auto);
-    grid-template-columns: 1;
+    grid-template-columns: 1fr;
     background: var(--fondo-color);
 }
